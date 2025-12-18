@@ -1,0 +1,1 @@
+This dataset was obtained from Kaggle, with the annual_medical_cost as the target variable. It contains 19 features and a record of 5000 entries. I'll explore the data and then apply various ML models to determine which one best fits this dataset
